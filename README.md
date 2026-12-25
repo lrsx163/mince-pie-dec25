@@ -9,6 +9,7 @@ Christmas morning, written for the make.fun "Blame the Robot: The Mince Pie
 Excuse-Off" competition. The program writes the excuse to `/output/entry.txt`
 (153 characters, inside the 160-character gate): sensors flag a Christmas
 riot risk, the evidence gets eaten, and guilt is scheduled for Boxing Day.
+No mince pies were consulted in the making of this excuse.
 
 ## Run it
 
